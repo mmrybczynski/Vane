@@ -6,14 +6,63 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		C166D8492F349A0F00B6EB79 /* TVServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C166D8482F349A0F00B6EB79 /* TVServices.framework */; };
+		C166D8502F349A0F00B6EB79 /* VaneTopShelf.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C166D8462F349A0F00B6EB79 /* VaneTopShelf.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C166D84E2F349A0F00B6EB79 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C166D82C2F3498FA00B6EB79 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C166D8452F349A0F00B6EB79;
+			remoteInfo = VaneTopShelf;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C166D8552F349A0F00B6EB79 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				C166D8502F349A0F00B6EB79 /* VaneTopShelf.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		C166D8342F3498FA00B6EB79 /* Vane.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Vane.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C166D8462F349A0F00B6EB79 /* VaneTopShelf.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = VaneTopShelf.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		C166D8482F349A0F00B6EB79 /* TVServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = TVServices.framework; path = System/Library/Frameworks/TVServices.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		C166D8512F349A0F00B6EB79 /* Exceptions for "VaneTopShelf" folder in "VaneTopShelf" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = C166D8452F349A0F00B6EB79 /* VaneTopShelf */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		C166D8362F3498FA00B6EB79 /* Vane */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = Vane;
+			sourceTree = "<group>";
+		};
+		C166D84A2F349A0F00B6EB79 /* VaneTopShelf */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				C166D8512F349A0F00B6EB79 /* Exceptions for "VaneTopShelf" folder in "VaneTopShelf" target */,
+			);
+			path = VaneTopShelf;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,6 +75,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		C166D8432F349A0F00B6EB79 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C166D8492F349A0F00B6EB79 /* TVServices.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -33,6 +90,8 @@
 			isa = PBXGroup;
 			children = (
 				C166D8362F3498FA00B6EB79 /* Vane */,
+				C166D84A2F349A0F00B6EB79 /* VaneTopShelf */,
+				C166D8472F349A0F00B6EB79 /* Frameworks */,
 				C166D8352F3498FA00B6EB79 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,8 +100,17 @@
 			isa = PBXGroup;
 			children = (
 				C166D8342F3498FA00B6EB79 /* Vane.app */,
+				C166D8462F349A0F00B6EB79 /* VaneTopShelf.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		C166D8472F349A0F00B6EB79 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C166D8482F349A0F00B6EB79 /* TVServices.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -55,10 +123,12 @@
 				C166D8302F3498FA00B6EB79 /* Sources */,
 				C166D8312F3498FA00B6EB79 /* Frameworks */,
 				C166D8322F3498FA00B6EB79 /* Resources */,
+				C166D8552F349A0F00B6EB79 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				C166D84F2F349A0F00B6EB79 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				C166D8362F3498FA00B6EB79 /* Vane */,
@@ -69,6 +139,28 @@
 			productName = Vane;
 			productReference = C166D8342F3498FA00B6EB79 /* Vane.app */;
 			productType = "com.apple.product-type.application";
+		};
+		C166D8452F349A0F00B6EB79 /* VaneTopShelf */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C166D8522F349A0F00B6EB79 /* Build configuration list for PBXNativeTarget "VaneTopShelf" */;
+			buildPhases = (
+				C166D8422F349A0F00B6EB79 /* Sources */,
+				C166D8432F349A0F00B6EB79 /* Frameworks */,
+				C166D8442F349A0F00B6EB79 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				C166D84A2F349A0F00B6EB79 /* VaneTopShelf */,
+			);
+			name = VaneTopShelf;
+			packageProductDependencies = (
+			);
+			productName = VaneTopShelf;
+			productReference = C166D8462F349A0F00B6EB79 /* VaneTopShelf.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -81,6 +173,9 @@
 				LastUpgradeCheck = 2620;
 				TargetAttributes = {
 					C166D8332F3498FA00B6EB79 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					C166D8452F349A0F00B6EB79 = {
 						CreatedOnToolsVersion = 26.2;
 					};
 				};
@@ -100,12 +195,20 @@
 			projectRoot = "";
 			targets = (
 				C166D8332F3498FA00B6EB79 /* Vane */,
+				C166D8452F349A0F00B6EB79 /* VaneTopShelf */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		C166D8322F3498FA00B6EB79 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C166D8442F349A0F00B6EB79 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +225,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		C166D8422F349A0F00B6EB79 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C166D84F2F349A0F00B6EB79 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C166D8452F349A0F00B6EB79 /* VaneTopShelf */;
+			targetProxy = C166D84E2F349A0F00B6EB79 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		C166D83D2F3498FC00B6EB79 /* Debug */ = {
@@ -304,6 +422,62 @@
 			};
 			name = Release;
 		};
+		C166D8532F349A0F00B6EB79 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 76237HA5DT;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = VaneTopShelf/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = VaneTopShelf;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = mr.Vane.VaneTopShelf;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+			};
+			name = Debug;
+		};
+		C166D8542F349A0F00B6EB79 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 76237HA5DT;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = VaneTopShelf/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = VaneTopShelf;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = mr.Vane.VaneTopShelf;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -321,6 +495,15 @@
 			buildConfigurations = (
 				C166D8402F3498FC00B6EB79 /* Debug */,
 				C166D8412F3498FC00B6EB79 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C166D8522F349A0F00B6EB79 /* Build configuration list for PBXNativeTarget "VaneTopShelf" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C166D8532F349A0F00B6EB79 /* Debug */,
+				C166D8542F349A0F00B6EB79 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
