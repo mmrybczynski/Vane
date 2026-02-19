@@ -1,0 +1,158 @@
+[
+  {
+    "name": "Europa",
+    "countries": [
+      {
+        "name": "Polska",
+        "states": null,
+        "cities": [
+          { "name": "Warszawa", "latitude": 52.2297, "longitude": 21.0122 },
+          { "name": "Kraków", "latitude": 50.0647, "longitude": 19.9450 },
+          { "name": "Gdańsk", "latitude": 54.3520, "longitude": 18.6466 },
+          { "name": "Wrocław", "latitude": 51.1079, "longitude": 17.0385 },
+          { "name": "Poznań", "latitude": 52.4064, "longitude": 16.9252 }
+        ]
+      },
+      {
+        "name": "Niemcy",
+        "states": [
+          {
+            "name": "Berlin",
+            "cities": [
+               { "name": "Berlin", "latitude": 52.5200, "longitude": 13.4050 }
+            ]
+          },
+          {
+            "name": "Bawaria",
+            "cities": [
+               { "name": "Monachium", "latitude": 48.1351, "longitude": 11.5820 },
+               { "name": "Norymberga", "latitude": 49.4521, "longitude": 11.0767 }
+            ]
+          }
+        ],
+        "cities": null
+      },
+      {
+        "name": "Wielka Brytania",
+        "states": null,
+        "cities": [
+          { "name": "Londyn", "latitude": 51.5074, "longitude": -0.1278 },
+          { "name": "Manchester", "latitude": 53.4808, "longitude": -2.2426 },
+          { "name": "Edinburgh", "latitude": 55.9533, "longitude": -3.1883 }
+        ]
+      },
+      {
+        "name": "Hiszpania",
+        "states": null,
+        "cities": [
+          { "name": "Madryt", "latitude": 40.4168, "longitude": -3.7038 },
+          { "name": "Barcelona", "latitude": 41.3851, "longitude": 2.1734 },
+          { "name": "Sewilla", "latitude": 37.3891, "longitude": -5.9845 }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Ameryka Północna",
+    "countries": [
+      {
+        "name": "USA",
+        "states": [
+          {
+            "name": "California",
+            "cities": [
+              { "name": "Los Angeles", "latitude": 34.0522, "longitude": -118.2437 },
+              { "name": "San Francisco", "latitude": 37.7749, "longitude": -122.4194 },
+              { "name": "San Diego", "latitude": 32.7157, "longitude": -117.1611 }
+            ]
+          },
+          {
+            "name": "New York",
+            "cities": [
+              { "name": "New York City", "latitude": 40.7128, "longitude": -74.0060 },
+              { "name": "Buffalo", "latitude": 42.8864, "longitude": -78.8784 }
+            ]
+          },
+          {
+            "name": "Texas",
+            "cities": [
+              { "name": "Houston", "latitude": 29.7604, "longitude": -95.3698 },
+              { "name": "Austin", "latitude": 30.2672, "longitude": -97.7431 }
+            ]
+          }
+        ],
+        "cities": null
+      },
+      {
+        "name": "Kanada",
+        "states": [
+          {
+            "name": "Ontario",
+            "cities": [
+              { "name": "Toronto", "latitude": 43.6532, "longitude": -79.3832 },
+              { "name": "Ottawa", "latitude": 45.4215, "longitude": -75.6972 }
+            ]
+          },
+          {
+            "name": "Quebec",
+            "cities": [
+              { "name": "Montreal", "latitude": 45.5017, "longitude": -73.5673 },
+              { "name": "Quebec City", "latitude": 46.8139, "longitude": -71.2080 }
+            ]
+          }
+        ],
+        "cities": null
+      },
+      {
+        "name": "Meksyk",
+        "states": null,
+        "cities": [
+          { "name": "Meksyk (CDMX)", "latitude": 19.4326, "longitude": -99.1332 },
+          { "name": "Guadalajara", "latitude": 20.6597, "longitude": -103.3496 },
+          { "name": "Monterrey", "latitude": 25.6866, "longitude": -100.3161 }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Ameryka Południowa",
+    "countries": [
+      {
+        "name": "Brazylia",
+        "states": [
+          {
+            "name": "São Paulo",
+            "cities": [
+              { "name": "São Paulo", "latitude": -23.5505, "longitude": -46.6333 },
+              { "name": "Campinas", "latitude": -22.9099, "longitude": -47.0626 }
+            ]
+          },
+          {
+            "name": "Rio de Janeiro",
+            "cities": [
+               { "name": "Rio de Janeiro", "latitude": -22.9068, "longitude": -43.1729 }
+            ]
+          }
+        ],
+        "cities": null
+      },
+      {
+        "name": "Argentyna",
+        "states": null,
+        "cities": [
+          { "name": "Buenos Aires", "latitude": -34.6037, "longitude": -58.3816 },
+          { "name": "Córdoba", "latitude": -31.4201, "longitude": -64.1888 },
+          { "name": "Rosario", "latitude": -32.9442, "longitude": -60.6505 }
+        ]
+      },
+      {
+        "name": "Kolumbia",
+        "states": null,
+        "cities": [
+          { "name": "Bogota", "latitude": 4.7110, "longitude": -74.0721 },
+          { "name": "Medellín", "latitude": 6.2442, "longitude": -75.5812 }
+        ]
+      }
+    ]
+  }
+]
