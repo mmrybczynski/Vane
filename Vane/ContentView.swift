@@ -8,16 +8,22 @@
 import SwiftUI
 
 struct ContentView: View {
+    
+    @AppStorage("savedLatitude") var savedLatitude: Double?
+    @AppStorage("savedLongitude") var savedLongitude: Double?
+    
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        if let lat = savedLatitude,
+           let lon = savedLongitude {
+            
+            WeatherContainerView(lat: lat, lon: lon)
+            
+        } else {
+            ContinentSelectionView()
         }
-        .padding()
     }
 }
+
 
 #Preview {
     ContentView()
